@@ -1,2 +1,2 @@
-# SALES_ANALYSIS
-This project contais the sales data analysis on a shop.
+# Shop-sales-analysis-power-bi
+Shop sales analysis power bi
